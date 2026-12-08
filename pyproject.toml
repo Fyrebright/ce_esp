@@ -1,0 +1,52 @@
+[project]
+name = "ci_edge_sim_py"
+version = "1.1.0"
+description = "Extension of EdgeSimPy with Carbon Intensity"
+authors = [
+    {name = "Paulo Severo", email = "paulo.severo@edu.pucrs.br"}
+]
+# readme = "README.md"
+requires-python = ">=3.12,!=3.14.1"
+package-mode = false
+dependencies = [
+    "cartopy (>=0.26.0,<0.27.0)",
+    "mesa (<3)",
+    "networkx (>=3.7,<4.0)",
+    "msgpack (>=1.2.4,<2.0.0)",
+    "numpy (>=2.5.5,<3.0.0)",
+    "matplotlib (>=3.11.2,<4.0.0)",
+    "scikit-learn (>=1.9.1,<2.0.0)",
+    "ortools (>=9.15.6755,<10.0.0)"
+]
+
+[build-system]
+requires = ["poetry-core>=1.0.0"]
+build-backend = "poetry.core.masonry.api"
+
+[tool.black]
+line-length = 130
+
+[tool.basedpyright]
+exclude = [
+    "**/__pycache__",
+]
+
+reportMissingImports = "error"
+typeCheckingMode = "off"
+
+# reportMissingTypeStubs = false
+# reportUnknownMemberType = false
+# reportUnusedCallResult = false
+# reportUnknownArgumentType = false
+# reportArgumentType = false
+# reportUnknownVariableType = false
+# reportAttributeAccessIssue = false
+# reportPrivateUsage = false
+# reportAny = false
+# reportOptionalMemberAccess = false
+
+[project.optional-dependencies]
+dev = [
+    "ipykernel (==7.3.0)",
+    "black[jupyter]"
+]

@@ -1,0 +1,11 @@
+{
+    "cSpell.ignoreWords": [
+        "jetson"
+    ],
+    "python.venvPath": "~/.cache/pypoetry/virtualenvs",
+    "jupyter.debugJustMyCode": false,
+    "debugpy.debugJustMyCode": false,
+    "black-formatter.interpreter": [
+        "~/.config/conda/envs/nb/bin/python"
+    ],
+}

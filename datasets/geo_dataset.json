@@ -1,0 +1,777 @@
+{
+    "NetworkSwitch": [
+        {
+            "attributes": {
+                "id": 1,
+                "coordinates": [
+                    59.913333,
+                    10.738889
+                ],
+                "active": true,
+                "power_model_parameters": {
+                    "chassis_power": 60,
+                    "ports_power_consumption": {
+                        "125": 1,
+                        "12.5": 0.3
+                    }
+                }
+            },
+            "relationships": {
+                "power_model": "ConteratoNetworkPowerModel",
+                "edge_servers": [
+                    {
+                        "class": "EdgeServer",
+                        "id": 1
+                    }
+                ],
+                "links": [],
+                "base_station": {
+                    "class": "BaseStation",
+                    "id": 1
+                }
+            }
+        },
+        {
+            "attributes": {
+                "id": 2,
+                "coordinates": [
+                    48.8567,
+                    2.3522
+                ],
+                "active": true,
+                "power_model_parameters": {
+                    "chassis_power": 60,
+                    "ports_power_consumption": {
+                        "125": 1,
+                        "12.5": 0.3
+                    }
+                }
+            },
+            "relationships": {
+                "power_model": "ConteratoNetworkPowerModel",
+                "edge_servers": [
+                    {
+                        "class": "EdgeServer",
+                        "id": 2
+                    }
+                ],
+                "links": [],
+                "base_station": {
+                    "class": "BaseStation",
+                    "id": 2
+                }
+            }
+        },
+        {
+            "attributes": {
+                "id": 3,
+                "coordinates": [
+                    48.2083,
+                    16.3725
+                ],
+                "active": true,
+                "power_model_parameters": {
+                    "chassis_power": 60,
+                    "ports_power_consumption": {
+                        "125": 1,
+                        "12.5": 0.3
+                    }
+                }
+            },
+            "relationships": {
+                "power_model": "ConteratoNetworkPowerModel",
+                "edge_servers": [
+                    {
+                        "class": "EdgeServer",
+                        "id": 3
+                    }
+                ],
+                "links": [],
+                "base_station": {
+                    "class": "BaseStation",
+                    "id": 3
+                }
+            }
+        },
+        {
+            "attributes": {
+                "id": 4,
+                "coordinates": [
+                    45.81305,
+                    15.9775
+                ],
+                "active": true,
+                "power_model_parameters": {
+                    "chassis_power": 60,
+                    "ports_power_consumption": {
+                        "125": 1,
+                        "12.5": 0.3
+                    }
+                }
+            },
+            "relationships": {
+                "power_model": "ConteratoNetworkPowerModel",
+                "edge_servers": [
+                    {
+                        "class": "EdgeServer",
+                        "id": 4
+                    }
+                ],
+                "links": [],
+                "base_station": {
+                    "class": "BaseStation",
+                    "id": 4
+                }
+            }
+        }
+    ],
+    "NetworkLink": [
+        {
+            "attributes": {
+                "id": 1,
+                "delay": 35.904,
+                "bandwidth": 0,
+                "bandwidth_demand": 0,
+                "active": true
+            },
+            "relationships": {
+                "topology": {
+                    "class": "Topology",
+                    "id": 1
+                },
+                "active_flows": [],
+                "applications": [],
+                "nodes": [
+                    {
+                        "class": "NetworkSwitch",
+                        "id": 1
+                    },
+                    {
+                        "class": "NetworkSwitch",
+                        "id": 2
+                    }
+                ]
+            }
+        },
+        {
+            "attributes": {
+                "id": 2,
+                "delay": 38.138,
+                "bandwidth": 0,
+                "bandwidth_demand": 0,
+                "active": true
+            },
+            "relationships": {
+                "topology": {
+                    "class": "Topology",
+                    "id": 1
+                },
+                "active_flows": [],
+                "applications": [],
+                "nodes": [
+                    {
+                        "class": "NetworkSwitch",
+                        "id": 1
+                    },
+                    {
+                        "class": "NetworkSwitch",
+                        "id": 3
+                    }
+                ]
+            }
+        },
+        {
+            "attributes": {
+                "id": 3,
+                "delay": 48.656,
+                "bandwidth": 0,
+                "bandwidth_demand": 0,
+                "active": true
+            },
+            "relationships": {
+                "topology": {
+                    "class": "Topology",
+                    "id": 1
+                },
+                "active_flows": [],
+                "applications": [],
+                "nodes": [
+                    {
+                        "class": "NetworkSwitch",
+                        "id": 1
+                    },
+                    {
+                        "class": "NetworkSwitch",
+                        "id": 4
+                    }
+                ]
+            }
+        },
+        {
+            "attributes": {
+                "id": 4,
+                "delay": 20.111,
+                "bandwidth": 0,
+                "bandwidth_demand": 0,
+                "active": true
+            },
+            "relationships": {
+                "topology": {
+                    "class": "Topology",
+                    "id": 1
+                },
+                "active_flows": [],
+                "applications": [],
+                "nodes": [
+                    {
+                        "class": "NetworkSwitch",
+                        "id": 2
+                    },
+                    {
+                        "class": "NetworkSwitch",
+                        "id": 3
+                    }
+                ]
+            }
+        },
+        {
+            "attributes": {
+                "id": 5,
+                "delay": 30.169,
+                "bandwidth": 0,
+                "bandwidth_demand": 0,
+                "active": true
+            },
+            "relationships": {
+                "topology": {
+                    "class": "Topology",
+                    "id": 1
+                },
+                "active_flows": [],
+                "applications": [],
+                "nodes": [
+                    {
+                        "class": "NetworkSwitch",
+                        "id": 2
+                    },
+                    {
+                        "class": "NetworkSwitch",
+                        "id": 4
+                    }
+                ]
+            }
+        },
+        {
+            "attributes": {
+                "id": 6,
+                "delay": 23.934,
+                "bandwidth": 0,
+                "bandwidth_demand": 0,
+                "active": true
+            },
+            "relationships": {
+                "topology": {
+                    "class": "Topology",
+                    "id": 1
+                },
+                "active_flows": [],
+                "applications": [],
+                "nodes": [
+                    {
+                        "class": "NetworkSwitch",
+                        "id": 3
+                    },
+                    {
+                        "class": "NetworkSwitch",
+                        "id": 4
+                    }
+                ]
+            }
+        }
+    ],
+    "BaseStation": [
+        {
+            "attributes": {
+                "id": 1,
+                "coordinates": [
+                    59.913333,
+                    10.738889
+                ],
+                "wireless_delay": 0
+            },
+            "relationships": {
+                "users": [
+                    {
+                        "class": "User",
+                        "id": 1
+                    },
+                    {
+                        "class": "User",
+                        "id": 2
+                    }
+                ],
+                "edge_servers": [
+                    {
+                        "class": "EdgeServer",
+                        "id": 1
+                    }
+                ],
+                "network_switch": {
+                    "class": "NetworkSwitch",
+                    "id": 1
+                }
+            }
+        },
+        {
+            "attributes": {
+                "id": 2,
+                "coordinates": [
+                    48.8567,
+                    2.3522
+                ],
+                "wireless_delay": 0
+            },
+            "relationships": {
+                "users": [
+                    {
+                        "class": "User",
+                        "id": 3
+                    },
+                    {
+                        "class": "User",
+                        "id": 4
+                    }
+                ],
+                "edge_servers": [
+                    {
+                        "class": "EdgeServer",
+                        "id": 2
+                    }
+                ],
+                "network_switch": {
+                    "class": "NetworkSwitch",
+                    "id": 2
+                }
+            }
+        },
+        {
+            "attributes": {
+                "id": 3,
+                "coordinates": [
+                    48.2083,
+                    16.3725
+                ],
+                "wireless_delay": 0
+            },
+            "relationships": {
+                "users": [
+                    {
+                        "class": "User",
+                        "id": 5
+                    },
+                    {
+                        "class": "User",
+                        "id": 6
+                    }
+                ],
+                "edge_servers": [
+                    {
+                        "class": "EdgeServer",
+                        "id": 3
+                    }
+                ],
+                "network_switch": {
+                    "class": "NetworkSwitch",
+                    "id": 3
+                }
+            }
+        },
+        {
+            "attributes": {
+                "id": 4,
+                "coordinates": [
+                    45.81305,
+                    15.9775
+                ],
+                "wireless_delay": 0
+            },
+            "relationships": {
+                "users": [
+                    {
+                        "class": "User",
+                        "id": 7
+                    },
+                    {
+                        "class": "User",
+                        "id": 8
+                    }
+                ],
+                "edge_servers": [
+                    {
+                        "class": "EdgeServer",
+                        "id": 4
+                    }
+                ],
+                "network_switch": {
+                    "class": "NetworkSwitch",
+                    "id": 4
+                }
+            }
+        }
+    ],
+    "User": [
+        {
+            "attributes": {
+                "id": 1,
+                "coordinates": [
+                    59.913333,
+                    10.738889
+                ],
+                "coordinates_trace": [],
+                "delays": {},
+                "delay_slas": {},
+                "communication_paths": {},
+                "making_requests": {},
+                "mobility_model_parameters": {}
+            },
+            "relationships": {
+                "access_patterns": {},
+                "mobility_model": "static_users",
+                "applications": [],
+                "base_station": {
+                    "class": "BaseStation",
+                    "id": 1
+                }
+            }
+        },
+        {
+            "attributes": {
+                "id": 2,
+                "coordinates": [
+                    59.913333,
+                    10.738889
+                ],
+                "coordinates_trace": [],
+                "delays": {},
+                "delay_slas": {},
+                "communication_paths": {},
+                "making_requests": {},
+                "mobility_model_parameters": {}
+            },
+            "relationships": {
+                "access_patterns": {},
+                "mobility_model": "static_users",
+                "applications": [],
+                "base_station": {
+                    "class": "BaseStation",
+                    "id": 1
+                }
+            }
+        },
+        {
+            "attributes": {
+                "id": 3,
+                "coordinates": [
+                    48.8567,
+                    2.3522
+                ],
+                "coordinates_trace": [],
+                "delays": {},
+                "delay_slas": {},
+                "communication_paths": {},
+                "making_requests": {},
+                "mobility_model_parameters": {}
+            },
+            "relationships": {
+                "access_patterns": {},
+                "mobility_model": "static_users",
+                "applications": [],
+                "base_station": {
+                    "class": "BaseStation",
+                    "id": 2
+                }
+            }
+        },
+        {
+            "attributes": {
+                "id": 4,
+                "coordinates": [
+                    48.8567,
+                    2.3522
+                ],
+                "coordinates_trace": [],
+                "delays": {},
+                "delay_slas": {},
+                "communication_paths": {},
+                "making_requests": {},
+                "mobility_model_parameters": {}
+            },
+            "relationships": {
+                "access_patterns": {},
+                "mobility_model": "static_users",
+                "applications": [],
+                "base_station": {
+                    "class": "BaseStation",
+                    "id": 2
+                }
+            }
+        },
+        {
+            "attributes": {
+                "id": 5,
+                "coordinates": [
+                    48.2083,
+                    16.3725
+                ],
+                "coordinates_trace": [],
+                "delays": {},
+                "delay_slas": {},
+                "communication_paths": {},
+                "making_requests": {},
+                "mobility_model_parameters": {}
+            },
+            "relationships": {
+                "access_patterns": {},
+                "mobility_model": "static_users",
+                "applications": [],
+                "base_station": {
+                    "class": "BaseStation",
+                    "id": 3
+                }
+            }
+        },
+        {
+            "attributes": {
+                "id": 6,
+                "coordinates": [
+                    48.2083,
+                    16.3725
+                ],
+                "coordinates_trace": [],
+                "delays": {},
+                "delay_slas": {},
+                "communication_paths": {},
+                "making_requests": {},
+                "mobility_model_parameters": {}
+            },
+            "relationships": {
+                "access_patterns": {},
+                "mobility_model": "static_users",
+                "applications": [],
+                "base_station": {
+                    "class": "BaseStation",
+                    "id": 3
+                }
+            }
+        },
+        {
+            "attributes": {
+                "id": 7,
+                "coordinates": [
+                    45.81305,
+                    15.9775
+                ],
+                "coordinates_trace": [],
+                "delays": {},
+                "delay_slas": {},
+                "communication_paths": {},
+                "making_requests": {},
+                "mobility_model_parameters": {}
+            },
+            "relationships": {
+                "access_patterns": {},
+                "mobility_model": "static_users",
+                "applications": [],
+                "base_station": {
+                    "class": "BaseStation",
+                    "id": 4
+                }
+            }
+        },
+        {
+            "attributes": {
+                "id": 8,
+                "coordinates": [
+                    45.81305,
+                    15.9775
+                ],
+                "coordinates_trace": [],
+                "delays": {},
+                "delay_slas": {},
+                "communication_paths": {},
+                "making_requests": {},
+                "mobility_model_parameters": {}
+            },
+            "relationships": {
+                "access_patterns": {},
+                "mobility_model": "static_users",
+                "applications": [],
+                "base_station": {
+                    "class": "BaseStation",
+                    "id": 4
+                }
+            }
+        }
+    ],
+    "ContainerLayer": [],
+    "ContainerImage": [],
+    "Service": [],
+    "ContainerRegistry": [],
+    "Application": [],
+    "EdgeServer": [
+        {
+            "attributes": {
+                "id": 1,
+                "available": true,
+                "model_name": "NVIDIA Jetson TX2",
+                "cpu": 4,
+                "memory": 8192,
+                "disk": 32768,
+                "cpu_demand": 0,
+                "memory_demand": 0,
+                "disk_demand": 0,
+                "coordinates": [
+                    59.913333,
+                    10.738889
+                ],
+                "max_concurrent_layer_downloads": 3,
+                "active": true,
+                "power_model_parameters": {
+                    "max_power_consumption": 15,
+                    "static_power_percentage": 7.5
+                }
+            },
+            "relationships": {
+                "power_model": null,
+                "base_station": {
+                    "class": "BaseStation",
+                    "id": 1
+                },
+                "network_switch": {
+                    "class": "NetworkSwitch",
+                    "id": 1
+                },
+                "services": [],
+                "container_layers": [],
+                "container_images": [],
+                "container_registries": []
+            }
+        },
+        {
+            "attributes": {
+                "id": 2,
+                "available": true,
+                "model_name": "NVIDIA Jetson TX2",
+                "cpu": 4,
+                "memory": 8192,
+                "disk": 32768,
+                "cpu_demand": 0,
+                "memory_demand": 0,
+                "disk_demand": 0,
+                "coordinates": [
+                    48.8567,
+                    2.3522
+                ],
+                "max_concurrent_layer_downloads": 3,
+                "active": true,
+                "power_model_parameters": {
+                    "max_power_consumption": 15,
+                    "static_power_percentage": 7.5
+                }
+            },
+            "relationships": {
+                "power_model": null,
+                "base_station": {
+                    "class": "BaseStation",
+                    "id": 2
+                },
+                "network_switch": {
+                    "class": "NetworkSwitch",
+                    "id": 2
+                },
+                "services": [],
+                "container_layers": [],
+                "container_images": [],
+                "container_registries": []
+            }
+        },
+        {
+            "attributes": {
+                "id": 3,
+                "available": true,
+                "model_name": "NVIDIA Jetson TX2",
+                "cpu": 4,
+                "memory": 8192,
+                "disk": 32768,
+                "cpu_demand": 0,
+                "memory_demand": 0,
+                "disk_demand": 0,
+                "coordinates": [
+                    48.2083,
+                    16.3725
+                ],
+                "max_concurrent_layer_downloads": 3,
+                "active": true,
+                "power_model_parameters": {
+                    "max_power_consumption": 15,
+                    "static_power_percentage": 7.5
+                }
+            },
+            "relationships": {
+                "power_model": null,
+                "base_station": {
+                    "class": "BaseStation",
+                    "id": 3
+                },
+                "network_switch": {
+                    "class": "NetworkSwitch",
+                    "id": 3
+                },
+                "services": [],
+                "container_layers": [],
+                "container_images": [],
+                "container_registries": []
+            }
+        },
+        {
+            "attributes": {
+                "id": 4,
+                "available": true,
+                "model_name": "NVIDIA Jetson TX2",
+                "cpu": 4,
+                "memory": 8192,
+                "disk": 32768,
+                "cpu_demand": 0,
+                "memory_demand": 0,
+                "disk_demand": 0,
+                "coordinates": [
+                    45.81305,
+                    15.9775
+                ],
+                "max_concurrent_layer_downloads": 3,
+                "active": true,
+                "power_model_parameters": {
+                    "max_power_consumption": 15,
+                    "static_power_percentage": 7.5
+                }
+            },
+            "relationships": {
+                "power_model": null,
+                "base_station": {
+                    "class": "BaseStation",
+                    "id": 4
+                },
+                "network_switch": {
+                    "class": "NetworkSwitch",
+                    "id": 4
+                },
+                "services": [],
+                "container_layers": [],
+                "container_images": [],
+                "container_registries": []
+            }
+        }
+    ],
+    "RandomDurationAndIntervalAccessPattern": [],
+    "CircularDurationAndIntervalAccessPattern": []
+}
